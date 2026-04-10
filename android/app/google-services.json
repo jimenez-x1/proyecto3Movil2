@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "708948611273",
+    "project_id": "concesionaria-app-movil2",
+    "storage_bucket": "concesionaria-app-movil2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708948611273:android:601b4e02de1bd03015fd18",
+        "android_client_info": {
+          "package_name": "com.example.concesionaria_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjtx2VeSV_ISd4ATvL84Px0xkTtKz2VYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708948611273:android:89a4a3c97204bb9415fd18",
+        "android_client_info": {
+          "package_name": "com.example.consecionaria_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjtx2VeSV_ISd4ATvL84Px0xkTtKz2VYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
